@@ -1,0 +1,1 @@
+This is the AzurasMagic wiki, currently working on the API page.
