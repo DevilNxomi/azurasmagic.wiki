@@ -1,10 +1,10 @@
 ## All current available events
-* SpellLoadedEvent
-* SpellLoadEvent
-* SpellSelectEvent
-* SpellUseEvent
-* WandLoadedEvent
-* WandLoadEvent
+* [SpellLoadedEvent](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API:-Events#spellloadedevent)
+* [SpellLoadEvent](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API:-Events#spellloadevent)
+* [SpellSelectEvent](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API:-Events#spellselectevent)
+* [SpellUseEvent](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API:-Events#spelluseevent)
+* [WandLoadedEvent](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API:-Events#wandloadedevent)
+* [WandLoadEvent](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API:-Events#wandloadevent)
 
 ## Explanation of the events stated above
 ### SpellLoadedEvent
