@@ -5,3 +5,8 @@ This page is simply a page to redirect you to the correct places. In addition, t
 * For explanation on all custom events, click here.
 * For explanation on how to create a custom wand, click here.
 * For explanation on how to create a custom spell, click here.
+
+
+## Maven/Gradle
+
+There currently isn't a gradle/maven repository available, I'll try to fix this issue in the future. (Never did this either, if anyone wants to help, go right ahead and contact me on either spigotmc or discord)
