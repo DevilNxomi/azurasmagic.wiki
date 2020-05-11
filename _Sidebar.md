@@ -3,6 +3,6 @@
 
 ### For developers
 * [Development API](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API)
-  * Events
+  * [Events](https://github.com/DevilNxomi/azurasmagic/wiki/Development-API:-Events)
   * Custom wands
   * Custom spells
